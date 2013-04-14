@@ -5,3 +5,4 @@ Welcome to the sigest wiki!
 Links Importantes:
 
 * http://eclipsesource.com/blogs/2011/05/30/merging-branches-in-eclipse-git-egit/
+* http://www.vivaolinux.com.br/artigo/Controle-de-versao-usando-Git-integrado-ao-Redmine
