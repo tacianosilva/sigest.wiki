@@ -3,6 +3,12 @@ Instalando o Sonar
 * http://docs.codehaus.org/display/SONAR/Setup+and+Upgrade
 * http://docs.codehaus.org/display/SONAR/Installing+and+Configuring+Maven
 
+Executando o sonar
+
+`C:\dev\sonarqube-4.3.2\bin\windows-x86-32\StartSonar.bat`
+
+* http://choudhury.com/blog/2011/06/11/setting-up-sonar/
+
 Chamando o Sonar com Maven
 
 `mvn clean install -Psonar sonar:sonar`
