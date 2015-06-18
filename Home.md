@@ -1,6 +1,6 @@
 Welcome to the sigest wiki!
 
-* [Dicas](https://github.com/tacianosilva/sigest/wiki/Dicas)
+* [Dicas para Configurar o Ambiente de Desenvolvimento](https://github.com/tacianosilva/sigest/wiki/Dicas)
 
 Links Importantes:
 
